@@ -9,8 +9,8 @@
 
 <!--使用的语言-搬砖动画-->
 <div align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=EVA-JianJun&theme=merko&hide=contribs&show_icons=true"  width="59%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EVA-JianJun&theme=merko&layout=compact" width="39%">
+<img src="https://github-stats-extended.vercel.app/api?username=EVA-JianJun&theme=merko&hide=contribs&show_icons=true"  width="59%">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=EVA-JianJun&theme=merko&layout=compact" width="39%">
 <img src="https://cdn.jsdelivr.net/gh/EVA-JianJun/EVA-JianJun/photos/images/hacker_a.gif" width="50%">
 </div>
 
@@ -53,4 +53,5 @@
 ![Git](https://img.shields.io/badge/-Git-FCC624?style=flat-square&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-pink?style=flat-square&logo=github)
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=EVA-JianJun&theme=merko)](https://github.com/EVA-JianJun)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=EVA-JianJun&theme=merko)
+
